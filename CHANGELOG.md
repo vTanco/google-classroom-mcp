@@ -8,6 +8,10 @@
 - **Modo de los adjuntos de Drive:** nuevo campo `shareMode` (`VIEW`, `EDIT`, `STUDENT_COPY` en tareas; `VIEW`, `EDIT` en materiales).
 - Scripts con `npm` en lugar de `bun`; dependencias actualizadas (`npm audit`: 0 vulnerabilidades).
 
+## 3.1.2 (2026-12-23)
+
+- Seguridad: `cross-spawn` pasa de 7.0.6 a 7.1.2, que corrige una inyección de comandos en Windows. Sin cambios de uso.
+
 ## 3.1.1 (2026-11-15)
 
 - README más visual: conversación de ejemplo, funciones, instalación en tres pasos y diagrama de privacidad como ilustraciones propias. Se muestra igual en GitHub y en npm.
